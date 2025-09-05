@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Web de Compraventa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Compraventa de Objetos</h1>
+  <p>Aquí podrás vender y comprar cosas.</p>
+
+  <button onclick="publicar()">Publicar tu anuncio</button>
+
+  <div id="anuncios"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

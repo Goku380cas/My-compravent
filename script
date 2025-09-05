@@ -1,0 +1,6 @@
+function publicar() {
+  const anuncios = document.getElementById("anuncios");
+  const nuevo = document.createElement("p");
+  nuevo.textContent = "Nuevo anuncio publicado 🚀";
+  anuncios.appendChild(nuevo);
+}
